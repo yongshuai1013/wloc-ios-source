@@ -1,0 +1,52 @@
+name: Build
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+jobs:
+  build:
+    runs-on: macos-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Select Xcode
+        run: |
+          ls /Applications | grep -i xcode || true
+          xcodebuild -version
+
+      - name: Build unsigned archive
+        run: |
+          xcodebuild archive \
+            -project RoamControl.xcodeproj \
+            -scheme RoamControl \
+            -configuration Release \
+            -destination 'generic/platform=iOS' \
+            -archivePath build/wloc.xcarchive \
+            CODE_SIGNING_ALLOWED=NO \
+            CODE_SIGNING_REQUIRED=NO \
+            CODE_SIGN_IDENTITY="" \
+            CODE_SIGN_ENTITLEMENTS="" \
+            DEVELOPMENT_TEAM=""
+
+      - name: Package IPAs (standard + tunnel)
+        run: |
+          APP="build/wloc.xcarchive/Products/Applications/RoamControl.app"
+          test -d "$APP"
+          # tunnel 版：原樣（含 WlocTunnel 擴展，需付費/企業憑證自簽）
+          mkdir -p build/tunnel/Payload
+          cp -R "$APP" build/tunnel/Payload/
+          (cd build/tunnel && zip -qry ../wloc-tunnel-unsigned.ipa Payload)
+          # standard 版：剔除隧道擴展，免費憑證可自簽（比照上游雙包形）
+          mkdir -p build/standard/Payload
+          cp -R "$APP" build/standard/Payload/
+          rm -rf build/standard/Payload/RoamControl.app/PlugIns/WlocTunnel.appex
+          (cd build/standard && zip -qry ../wloc-standard-unsigned.ipa Payload)
+          ls -l build/*.ipa
+
+      - name: Upload IPAs
+        uses: actions/upload-artifact@v4
+        with:
+          name: wloc-ipas
+          path: build/*.ipa

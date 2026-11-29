@@ -7,34 +7,13 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
-		A10000000000000000000001 /* Frameworks/RoamPairingFFI.xcframework in Frameworks */ = {isa = PBXBuildFile; fileRef = A10000000000000000000002 /* Frameworks/RoamPairingFFI.xcframework */; };
-		B0000000000000000000000C /* WlocLiveActivity.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = B00000000000000000000001 /* WlocLiveActivity.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
 		C0000000000000000000000C /* WlocTunnel.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = C00000000000000000000001 /* WlocTunnel.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
 /* End PBXBuildFile section */
 
 /* Begin PBXCopyFilesBuildPhase section */
-		B0000000000000000000000B /* Embed Foundation Extensions */ = {
-			isa = PBXCopyFilesBuildPhase;
-			buildActionMask = 2147483647;
-			dstPath = "";
-			dstSubfolderSpec = 13;
-			files = (
-				B0000000000000000000000C /* WlocLiveActivity.appex in Embed Foundation Extensions */,
-				C0000000000000000000000C /* WlocTunnel.appex in Embed Foundation Extensions */,
-			);
-			name = "Embed Foundation Extensions";
-			runOnlyForDeploymentPostprocessing = 0;
-		};
 /* End PBXCopyFilesBuildPhase section */
 
 /* Begin PBXContainerItemProxy section */
-		B0000000000000000000000E /* PBXContainerItemProxy */ = {
-			isa = PBXContainerItemProxy;
-			containerPortal = A0000000000000000000000A /* Project object */;
-			proxyType = 1;
-			remoteGlobalIDString = B00000000000000000000004;
-			remoteInfo = WlocLiveActivity;
-		};
 		C0000000000000000000000A /* PBXContainerItemProxy */ = {
 			isa = PBXContainerItemProxy;
 			containerPortal = A0000000000000000000000A /* Project object */;
@@ -46,30 +25,19 @@
 
 /* Begin PBXFileReference section */
 		A00000000000000000000001 /* RoamControl.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = RoamControl.app; sourceTree = BUILT_PRODUCTS_DIR; };
-		A10000000000000000000002 /* Frameworks/RoamPairingFFI.xcframework */ = {isa = PBXFileReference; explicitFileType = wrapper.xcframework; path = Frameworks/RoamPairingFFI.xcframework; sourceTree = "<group>"; };
 		A20000000000000000000001 /* Configuration/Local.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; path = Configuration/Local.xcconfig; sourceTree = "<group>"; };
-		B00000000000000000000001 /* WlocLiveActivity.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = WlocLiveActivity.appex; sourceTree = BUILT_PRODUCTS_DIR; };
 		C00000000000000000000001 /* WlocTunnel.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = WlocTunnel.appex; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
 		A00000000000000000000002 /* RoamControl */ = {isa = PBXFileSystemSynchronizedRootGroup; explicitFileTypes = {}; explicitFolders = (); path = RoamControl; sourceTree = "<group>"; };
 		B00000000000000000000002 /* Shared */ = {isa = PBXFileSystemSynchronizedRootGroup; explicitFileTypes = {}; explicitFolders = (); path = Shared; sourceTree = "<group>"; };
-		B00000000000000000000003 /* WlocLiveActivity */ = {isa = PBXFileSystemSynchronizedRootGroup; explicitFileTypes = {}; explicitFolders = (); path = WlocLiveActivity; sourceTree = "<group>"; };
 		C00000000000000000000002 /* WlocTunnel */ = {isa = PBXFileSystemSynchronizedRootGroup; explicitFileTypes = {}; explicitFolders = (); path = WlocTunnel; sourceTree = "<group>"; };
 		C0000000000000000000000D /* TunnelShared */ = {isa = PBXFileSystemSynchronizedRootGroup; explicitFileTypes = {}; explicitFolders = (); path = TunnelShared; sourceTree = "<group>"; };
 /* End PBXFileSystemSynchronizedRootGroup section */
 
 /* Begin PBXFrameworksBuildPhase section */
 		A00000000000000000000003 /* Frameworks */ = {
-			isa = PBXFrameworksBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-				A10000000000000000000001 /* Frameworks/RoamPairingFFI.xcframework in Frameworks */,
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-		};
-		B00000000000000000000006 /* Frameworks */ = {
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
@@ -91,11 +59,9 @@
 			children = (
 				A00000000000000000000002 /* RoamControl */,
 				B00000000000000000000002 /* Shared */,
-				B00000000000000000000003 /* WlocLiveActivity */,
 				C00000000000000000000002 /* WlocTunnel */,
 				C0000000000000000000000D /* TunnelShared */,
 				A20000000000000000000001 /* Configuration/Local.xcconfig */,
-				A10000000000000000000002 /* Frameworks/RoamPairingFFI.xcframework */,
 				A00000000000000000000005 /* Products */,
 			);
 			sourceTree = "<group>";
@@ -104,7 +70,6 @@
 			isa = PBXGroup;
 			children = (
 				A00000000000000000000001 /* RoamControl.app */,
-				B00000000000000000000001 /* WlocLiveActivity.appex */,
 				C00000000000000000000001 /* WlocTunnel.appex */,
 			);
 			name = Products;
@@ -120,12 +85,10 @@
 				A00000000000000000000008 /* Sources */,
 				A00000000000000000000003 /* Frameworks */,
 				A00000000000000000000009 /* Resources */,
-				B0000000000000000000000B /* Embed Foundation Extensions */,
 			);
 			buildRules = (
 			);
 			dependencies = (
-				B0000000000000000000000D /* PBXTargetDependency */,
 				C0000000000000000000000B /* PBXTargetDependency */,
 			);
 			fileSystemSynchronizedGroups = (
@@ -137,27 +100,6 @@
 			productName = RoamControl;
 			productReference = A00000000000000000000001 /* RoamControl.app */;
 			productType = "com.apple.product-type.application";
-		};
-		B00000000000000000000004 /* WlocLiveActivity */ = {
-			isa = PBXNativeTarget;
-			buildConfigurationList = B00000000000000000000008 /* Build configuration list for PBXNativeTarget "WlocLiveActivity" */;
-			buildPhases = (
-				B00000000000000000000005 /* Sources */,
-				B00000000000000000000006 /* Frameworks */,
-				B00000000000000000000007 /* Resources */,
-			);
-			buildRules = (
-			);
-			dependencies = (
-			);
-			fileSystemSynchronizedGroups = (
-				B00000000000000000000003 /* WlocLiveActivity */,
-				B00000000000000000000002 /* Shared */,
-			);
-			name = WlocLiveActivity;
-			productName = WlocLiveActivity;
-			productReference = B00000000000000000000001 /* WlocLiveActivity.appex */;
-			productType = "com.apple.product-type.app-extension";
 		};
 		C00000000000000000000003 /* WlocTunnel */ = {
 			isa = PBXNativeTarget;
@@ -193,9 +135,6 @@
 					A00000000000000000000006 = {
 						CreatedOnToolsVersion = 16.0;
 					};
-					B00000000000000000000004 = {
-						CreatedOnToolsVersion = 16.0;
-					};
 				};
 			};
 			buildConfigurationList = A0000000000000000000000B /* Build configuration list for PBXProject "RoamControl" */;
@@ -212,7 +151,6 @@
 			projectRoot = "";
 			targets = (
 				A00000000000000000000006 /* RoamControl */,
-				B00000000000000000000004 /* WlocLiveActivity */,
 				C00000000000000000000003 /* WlocTunnel */,
 			);
 		};
@@ -220,13 +158,6 @@
 
 /* Begin PBXResourcesBuildPhase section */
 		A00000000000000000000009 /* Resources */ = {
-			isa = PBXResourcesBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-		};
-		B00000000000000000000007 /* Resources */ = {
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
@@ -250,13 +181,6 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
-		B00000000000000000000005 /* Sources */ = {
-			isa = PBXSourcesBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-		};
 		C00000000000000000000004 /* Sources */ = {
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
@@ -267,11 +191,6 @@
 /* End PBXSourcesBuildPhase section */
 
 /* Begin PBXTargetDependency section */
-		B0000000000000000000000D /* PBXTargetDependency */ = {
-			isa = PBXTargetDependency;
-			target = B00000000000000000000004 /* WlocLiveActivity */;
-			targetProxy = B0000000000000000000000E /* PBXContainerItemProxy */;
-		};
 		C0000000000000000000000B /* PBXTargetDependency */ = {
 			isa = PBXTargetDependency;
 			target = C00000000000000000000003 /* WlocTunnel */;
@@ -294,7 +213,7 @@
 					"DEBUG=1",
 					"$(inherited)",
 				);
-				IPHONEOS_DEPLOYMENT_TARGET = 27.0;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
 				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
 				ONLY_ACTIVE_ARCH = YES;
 				SDKROOT = iphoneos;
@@ -312,7 +231,7 @@
 				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
 				ENABLE_NS_ASSERTIONS = NO;
 				GCC_C_LANGUAGE_STANDARD = gnu17;
-				IPHONEOS_DEPLOYMENT_TARGET = 27.0;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
 				SDKROOT = iphoneos;
 				SWIFT_COMPILATION_MODE = wholemodule;
 				SWIFT_OPTIMIZATION_LEVEL = "-O";
@@ -332,7 +251,7 @@
 				"EXCLUDED_ARCHS[sdk=iphonesimulator*]" = x86_64;
 				GENERATE_INFOPLIST_FILE = NO;
 				INFOPLIST_FILE = "Configuration/RoamControl-Info.plist";
-				IPHONEOS_DEPLOYMENT_TARGET = 27.0;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
 				MARKETING_VERSION = 1.3;
 				PRODUCT_BUNDLE_IDENTIFIER = com.yu9191.wloc;
 				PRODUCT_NAME = "$(TARGET_NAME)";
@@ -359,7 +278,7 @@
 				"EXCLUDED_ARCHS[sdk=iphonesimulator*]" = x86_64;
 				GENERATE_INFOPLIST_FILE = NO;
 				INFOPLIST_FILE = "Configuration/RoamControl-Info.plist";
-				IPHONEOS_DEPLOYMENT_TARGET = 27.0;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
 				MARKETING_VERSION = 1.3;
 				PRODUCT_BUNDLE_IDENTIFIER = com.yu9191.wloc;
 				PRODUCT_NAME = "$(TARGET_NAME)";
@@ -374,62 +293,6 @@
 			};
 			name = Release;
 		};
-		B00000000000000000000009 /* Debug */ = {
-			isa = XCBuildConfiguration;
-			baseConfigurationReference = A20000000000000000000001 /* Configuration/Local.xcconfig */;
-			buildSettings = {
-				CODE_SIGN_STYLE = Automatic;
-				CURRENT_PROJECT_VERSION = 38;
-				"EXCLUDED_ARCHS[sdk=iphonesimulator*]" = x86_64;
-				GENERATE_INFOPLIST_FILE = NO;
-				INFOPLIST_FILE = "Configuration/WlocLiveActivity-Info.plist";
-				INFOPLIST_KEY_CFBundleDisplayName = wloc;
-				IPHONEOS_DEPLOYMENT_TARGET = 27.0;
-				LD_RUNPATH_SEARCH_PATHS = (
-					"$(inherited)",
-					"@executable_path/../../Frameworks",
-				);
-				MARKETING_VERSION = 1.3;
-				PRODUCT_BUNDLE_IDENTIFIER = com.yu9191.wloc.LiveActivity;
-				PRODUCT_NAME = "$(TARGET_NAME)";
-				SKIP_INSTALL = YES;
-				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
-				SUPPORTS_MACCATALYST = NO;
-				SWIFT_EMIT_LOC_STRINGS = YES;
-				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
-				SWIFT_VERSION = 5.0;
-				TARGETED_DEVICE_FAMILY = "1,2";
-			};
-			name = Debug;
-		};
-		B0000000000000000000000A /* Release */ = {
-			isa = XCBuildConfiguration;
-			baseConfigurationReference = A20000000000000000000001 /* Configuration/Local.xcconfig */;
-			buildSettings = {
-				CODE_SIGN_STYLE = Automatic;
-				CURRENT_PROJECT_VERSION = 38;
-				"EXCLUDED_ARCHS[sdk=iphonesimulator*]" = x86_64;
-				GENERATE_INFOPLIST_FILE = NO;
-				INFOPLIST_FILE = "Configuration/WlocLiveActivity-Info.plist";
-				INFOPLIST_KEY_CFBundleDisplayName = wloc;
-				IPHONEOS_DEPLOYMENT_TARGET = 27.0;
-				LD_RUNPATH_SEARCH_PATHS = (
-					"$(inherited)",
-					"@executable_path/../../Frameworks",
-				);
-				MARKETING_VERSION = 1.3;
-				PRODUCT_BUNDLE_IDENTIFIER = com.yu9191.wloc.LiveActivity;
-				PRODUCT_NAME = "$(TARGET_NAME)";
-				SKIP_INSTALL = YES;
-				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
-				SUPPORTS_MACCATALYST = NO;
-				SWIFT_EMIT_LOC_STRINGS = YES;
-				SWIFT_OPTIMIZATION_LEVEL = "-O";
-				SWIFT_VERSION = 5.0;
-				TARGETED_DEVICE_FAMILY = "1,2";
-			};
-			name = Release;
-		};
 		C00000000000000000000008 /* Debug */ = {
 			isa = XCBuildConfiguration;
 			baseConfigurationReference = A20000000000000000000001 /* Configuration/Local.xcconfig */;
@@ -441,7 +304,7 @@
 				GENERATE_INFOPLIST_FILE = NO;
 				INFOPLIST_FILE = "Configuration/WlocTunnel-Info.plist";
 				INFOPLIST_KEY_CFBundleDisplayName = "wloc 本机隧道";
-				IPHONEOS_DEPLOYMENT_TARGET = 27.0;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/../../Frameworks",
@@ -470,7 +333,7 @@
 				GENERATE_INFOPLIST_FILE = NO;
 				INFOPLIST_FILE = "Configuration/WlocTunnel-Info.plist";
 				INFOPLIST_KEY_CFBundleDisplayName = "wloc 本机隧道";
-				IPHONEOS_DEPLOYMENT_TARGET = 27.0;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/../../Frameworks",
@@ -505,15 +368,6 @@
 			buildConfigurations = (
 				A0000000000000000000000C /* Debug */,
 				A0000000000000000000000D /* Release */,
-			);
-			defaultConfigurationIsVisible = 0;
-			defaultConfigurationName = Release;
-		};
-		B00000000000000000000008 /* Build configuration list for PBXNativeTarget "WlocLiveActivity" */ = {
-			isa = XCConfigurationList;
-			buildConfigurations = (
-				B00000000000000000000009 /* Debug */,
-				B0000000000000000000000A /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
